@@ -34,3 +34,6 @@ vertical: worker passports, site verification, Dalux/BIM integration.
 AI agents are entering construction workflows (QA checks, documentation,
 planning). The same verified-work ledger covers human crews and AI agents
 in one trust record.
+
+Contact: thinker-holdups-6n@icloud.com
+Ecosystem: https://github.com/norembo/agent-passport/blob/main/docs/ECOSYSTEM.md
